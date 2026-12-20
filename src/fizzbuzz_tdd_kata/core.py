@@ -1,4 +1,3 @@
-
 def fizzbuzz(n: int) -> str:
     """Return the FizzBuzz representation of the integer n.
 
@@ -20,5 +19,3 @@ def fizzbuzz(n: int) -> str:
         result += "Buzz"
 
     return result or str(n)
-
-
