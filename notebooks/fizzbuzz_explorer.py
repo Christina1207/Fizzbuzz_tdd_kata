@@ -3,8 +3,11 @@
 # dependencies = [
 #     "marimo",
 #     "matplotlib",
+#     "fizzbuzz-tdd-kata",
 #     "pytest==9.2.0",
 # ]
+# [tool.uv.sources]
+# fizzbuzz-tdd-kata = { path = "../dist/fizzbuzz_tdd_kata-0.1.0-py3-none-any.whl" }
 # ///
 
 import marimo
